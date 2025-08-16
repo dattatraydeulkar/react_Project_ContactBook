@@ -1,0 +1,119 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box; 
+}
+.body {
+  background-color: black;
+  font-family: Arial, Helvetica, sans-serif;  
+}
+.logo {
+  width: 502px;
+  height: 552;
+  position: absolute;
+  top: 80px;
+  left: 130px;
+
+}
+.contaner {
+  width: 1220px;
+  margin: 0px auto;
+  height: 640px;
+  display: flex;
+  gap: 10px;
+}
+.side1 {
+    width: 600px;
+}
+.aside {
+  width: 600px;
+  margin-right: 50px;
+  margin-top: 60px;
+}
+
+h1 {
+  color: whitesmoke;
+  align-content: center;
+  font-size: 60px;
+  margin-bottom: 0px;
+  padding: 0px;
+}
+.textColor {
+  color: #f59e0b;
+}
+h5 {
+  margin: 5px;
+  color: #8a8c8f;
+}
+h2 {
+  color: #6b7280;
+  font-size: 20px;
+}
+.username {
+  border-radius: 5px;
+  margin: 10px 0px 20px 0px;
+  align-items: center;
+  background-color: #ffffff;
+  height: 50px;
+  width: 400px;
+  text-indent: 15px;
+}
+.username:focus{
+border: 1px solid #f59e0b;
+outline: none;
+}
+.password1 {
+  border: none;
+  border-radius: 5px;
+  margin: 2px 0px 0px 0px;
+  align-items: center;
+  background-color: #ffffff;
+  height: 50px;
+  width: 400px;
+  text-indent: 15px;
+}
+.password1:focus{
+border: 1px solid #f59e0b;
+outline: none;
+}
+p {
+  color: #f59e0b;
+  text-decoration: underline;
+  text-align: end;
+  font-size: 14px;
+  margin-right: 84px;
+  margin-top: 8px;
+  font-weight: 20px;
+}
+
+.login{
+  border-radius: 30px;
+  margin: 30px 0px 0px 0px;
+  align-items: center;
+  height: 50px;
+  width: 400px;
+  color: #f59e0b;
+  font-size: 17px;
+  font-weight: bolder;
+  background-color: #FFFBEB;
+
+}
+.login:hover{
+  background-color: #f59e0b;
+  color: white ;
+}
+.lastLine{
+  color:#9CA3AF;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+.one{
+   color: #f59e0b;
+   text-decoration: underline;
+   cursor: pointer;
+
+}
+a{
+text-decoration: none;
+}
